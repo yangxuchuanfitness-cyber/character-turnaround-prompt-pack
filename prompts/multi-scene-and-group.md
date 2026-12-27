@@ -1,6 +1,6 @@
 # Multi-Scene, Expression & Two-Character Prompt Templates
 
-Use with a pinned character reference in [Pixmint Image-to-Image](https://pixmint.ai/image-to-image) or any multi-reference image workspace.
+Use the same reference for expressions or a storyboard frame. In [Pixmint Image-to-Image](https://pixmint.ai/image-to-image), choose a model that accepts two images for a garment reference or a second character. The headings describe goals. Compare each result with both references when using two images.
 
 ---
 

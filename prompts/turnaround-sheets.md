@@ -1,6 +1,6 @@
 # 4-View Character Turnaround Sheet Prompt Templates
 
-Designed for single-reference image-to-image turnaround generation (works with GPT Image 2.6, Nano Banana 2, Seedream 5.5, and [Pixmint Character Turnaround Sheet](https://pixmint.ai/character-turnaround-sheet)).
+Use one reference. These templates request front, three-quarter, side and back views. The [Pixmint Character Turnaround Sheet](https://pixmint.ai/character-turnaround-sheet) red-scarf example used a different prompt and order (front, left profile, back, three-quarter). Its GPT Image 2.5 result kept the scarf, but the hands and sweater hem moved. That example does not establish how these four templates perform.
 
 ---
 
